@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/matthiasnattke/lawn-mower-scene-card/main/images/icon.png" alt="" width="96" height="96">
+</p>
+
 # Lawn Mower Scene Card
 
 <p align="center">
